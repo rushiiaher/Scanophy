@@ -1,0 +1,25 @@
+# Secrets and local data (never commit)
+.env
+.env.*
+*.bak
+*.db
+demo_logins.txt
+
+# Python
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
+
+# Flutter / Android build output
+.dart_tool/
+build/
+.kotlin/
+*.log
+local.properties
+*.iml
+.idea/
+
+# PlatformIO
+.pio/
+.vscode/
